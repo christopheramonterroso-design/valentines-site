@@ -1,0 +1,41 @@
+h1 {
+    color: black;
+}
+
+body {
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+header {
+    text-align: center;
+}
+
+img {
+  width: 300px;
+  margin-bottom: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    margin: 10px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+
+/* Yes button */
+.yes {
+    background-color: green;
+}
+
+/* No button */
+.no {
+    background-color: red;
+}
